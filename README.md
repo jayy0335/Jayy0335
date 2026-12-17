@@ -17,7 +17,7 @@
 
 - 📫 How to reach me **jazibkhan1212@gmail.com**
 
-- CheckOut my Portfolio https://jazib-ali-khan-4j4w1pj.gamma.site/
+- CheckOut my Portfolio https://jayy0335.github.io/
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
